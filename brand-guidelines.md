@@ -87,7 +87,7 @@ Nunca separe as duas palavras com espaço ou hífen. `BACKSTAGE` é sempre uma p
 - **Uso:** Contratos, crachás, camisetas, sinalização física, papelaria impressa
 - **Regra:** ⛔ NUNCA usar em telas — proibido em site, app, PPT, redes sociais, e-mail
 - **Técnica:** Linhas horizontais finas cortando as letras de AFFAIRS (arquivo vetorial SVG/PDF)
-- **Proporção das listras:** aprox. 75% sólido + 25% gap (3:1)
+- **Proporção das listras:** 73% sólido e 27% de vão. Cortes com o mesmo ritmo nas versões horizontal, empilhada e monograma.
 
 ```css
 /* Simulação CSS — apenas para mockups internos, NÃO para produção digital */
