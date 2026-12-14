@@ -1,5 +1,5 @@
 # Backstage Affairs — Brand Guidelines
-**Versão 3.2 · Dezembro 2026**
+**Versão 3.3 · Dezembro 2026**
 
 ---
 
@@ -301,11 +301,13 @@ O Issue é uma edição de revista em vídeo sobre tendências, tecnologia e mer
 | Caso | 60–90 s | 75 s |
 | Estreia ou especial | 90–120 s | 105 s |
 
-- Manter o desenho de BACKSTAGE. Usar matriz de LED 5 × 7 âmbar #FFB800 só na palavra ISSUE da marca editorial. Acendimento de 0,45 s. A assinatura institucional permanece monocromática com névoa branca em AFFAIRS.
-- Usar grade quente com pele natural, sombras discretamente frias e scanline de 1 px a cada 4 px em 1080p. Atenuar 3% em pessoas, 9–14% em vinhetas. Usar glitch de 3–5 quadros nas mudanças de ideia. Vincular cada objeto à fala ou ao gesto.
+- Preservar o desenho de BACKSTAGE. Construir ISSUE na mesma tipografia com face branca e duplicações em azul #00CFFF à direita e acima e rosa #FF165C à esquerda e abaixo. A névoa branca pertence a AFFAIRS. Reservar o vermelho LED #FF0033 para a numeração, os marcadores e o relógio.
+- Começar pela fala. Usar a filmagem real em todos os planos, inclusive sob a vinheta e o fechamento. Extrair a capa de um quadro da vinheta. Numerar as edições a partir de Nº 01. Uma revisão mantém o número.
+- Trabalhar a luz de cobre localizada e as sombras frias com pele natural. Proteger brancos e pretos. Comparar com o original em luz e sombra. Usar scanline de 1 px a cada 4 px em 1080p, com cerca de 1% de atenuação em pessoas. Reservar o glitch de 3 a 6 quadros para mudanças de ideia.
+- Fazer os efeitos reagirem ao gesto no próprio quadro. Conferir o pico de áudio com o primeiro quadro de abertura dos dedos. Acompanhar o objeto físico com rastreamento. Manter olhos e boca livres. Usar Space Mono Bold nos indicadores.
 - Compor em 1080 × 1920, H.264 e Rec.709. Legenda Roboto Condensed 700, 60–65 px de partida e até duas linhas. Manter a voz em primeiro plano. Alvo de −16 a −14 LUFS integrado e pico real até −1 dBTP.
 - Conferir a fala, grafia, enquadramento, contraste sem som, recortes do perfil, emendas dos Destaques e transições no arquivo final. Ajustar os tempos pela retenção, envios e salvamentos observados, comparando pautas equivalentes.
 
 ---
 
-*Backstage Affairs Brand System · Versão 3.2 · Dezembro 2026*
+*Backstage Affairs Brand System · Versão 3.3 · Dezembro 2026*
