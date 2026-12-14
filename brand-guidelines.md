@@ -1,5 +1,5 @@
 # Backstage Affairs — Brand Guidelines
-**Versão 3.1 · Abril 2026**
+**Versão 3.2 · Dezembro 2026**
 
 ---
 
@@ -288,4 +288,24 @@ A Backstage Affairs comunica com precisão técnica e postura executiva. Nunca i
 
 ---
 
-*Backstage Affairs Brand System · Versão 3.1 · Abril 2026*
+## 14. Backstage Issue e produção de vídeo
+
+[Guia de vídeo e roteiro](video.html) · [Assinatura vetorial da editoria](assets/logos/backstage-issue.svg)
+
+O Issue é uma edição de revista em vídeo sobre tendências, tecnologia e mercado. Abra com uma pergunta concreta. Mostre a consequência e uma aplicação observável. Termine com a decisão que a pessoa poderá tomar. Defina a mensagem central antes da edição e proponha uma duração com justificativa a cada pauta.
+
+| Formato | Faixa inicial | Alvo para testar |
+|---|---|---|
+| Tendência | 20–30 s | 25 s |
+| Dica ou prompt | 35–55 s | 45 s |
+| Caso | 60–90 s | 75 s |
+| Estreia ou especial | 90–120 s | 105 s |
+
+- Manter o desenho de BACKSTAGE. Usar matriz de LED 5 × 7 âmbar #FFB800 só na palavra ISSUE da marca editorial. Acendimento de 0,45 s. A assinatura institucional permanece monocromática com névoa branca em AFFAIRS.
+- Usar grade quente com pele natural, sombras discretamente frias e scanline de 1 px a cada 4 px em 1080p. Atenuar 3% em pessoas, 9–14% em vinhetas. Usar glitch de 3–5 quadros nas mudanças de ideia. Vincular cada objeto à fala ou ao gesto.
+- Compor em 1080 × 1920, H.264 e Rec.709. Legenda Roboto Condensed 700, 60–65 px de partida e até duas linhas. Manter a voz em primeiro plano. Alvo de −16 a −14 LUFS integrado e pico real até −1 dBTP.
+- Conferir a fala, grafia, enquadramento, contraste sem som, recortes do perfil, emendas dos Destaques e transições no arquivo final. Ajustar os tempos pela retenção, envios e salvamentos observados, comparando pautas equivalentes.
+
+---
+
+*Backstage Affairs Brand System · Versão 3.2 · Dezembro 2026*
